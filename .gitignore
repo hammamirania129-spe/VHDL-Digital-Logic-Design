@@ -1,0 +1,6 @@
+work/
+*.cf
+*.vcd
+*.wlf
+transcript
+*.o
